@@ -1,0 +1,25 @@
+Crear un proyecto en java que contenga una clase padre que herede sus   y comportamiento a 
+3 clases hijas. Además estas 3 clases hijas, deben contener al menos 1 atributo propio de esa clase.
+Finalmente implementar el concepto de abstracción, encapsulamiento, herencia y polimorfismo.
+
+Catalogo de juegos
+- plataforma pc
+- plataforma play
+- plataforma xbox
+- plataforma wii
+
+
+
+CATALOGO DE STEAM
+JUEGO
+ TITULO
+ PEGI
+ EMPRESA DESARROLLADORA
+ LOGROS
+ VERSION
+ PARA QUE CONSOLA ESTA DISPONIBLE
+
+ jugar():
+ prestar():
+ descargar():
+ actualizar():
